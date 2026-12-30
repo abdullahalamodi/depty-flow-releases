@@ -99,6 +99,39 @@
       "duration_seconds": 39,
       "file": "media/DeptyFlow-08-Backup-Branded.mp4",
       "poster": "posters/DeptyFlow-08-Backup-Branded.jpg"
+    },
+    {
+      "id": "09",
+      "category": "accounting",
+      "title_ar": "العملاء والموردون وكشف الحساب",
+      "title_en": "Customers, suppliers and statements",
+      "summary_ar": "إضافة الأطراف ومراجعة الأرصدة وتصدير كشف الحساب.",
+      "summary_en": "Add parties, review balances and export statements.",
+      "duration_seconds": 60,
+      "file": "media/DeptyFlow-09-Party-Statements-Branded.mp4",
+      "poster": "posters/DeptyFlow-09-Party-Statements-Branded.jpg"
+    },
+    {
+      "id": "10",
+      "category": "accounting",
+      "title_ar": "تسجيل مصروف",
+      "title_en": "Record an expense",
+      "summary_ar": "تسجيل تكلفة المحل من الصندوق ومراجعة الحركة المالية.",
+      "summary_en": "Record a shop expense from cash and review the transaction.",
+      "duration_seconds": 53,
+      "file": "media/DeptyFlow-10-Expense-Branded.mp4",
+      "poster": "posters/DeptyFlow-10-Expense-Branded.jpg"
+    },
+    {
+      "id": "11",
+      "category": "accounting",
+      "title_ar": "القيود والتسويات المحاسبية",
+      "title_en": "Journal entries and adjustments",
+      "summary_ar": "إنشاء قيد متوازن وحفظ مسودته واعتماده مع توثيق التصحيح.",
+      "summary_en": "Create, balance, save and post an accounting adjustment.",
+      "duration_seconds": 69,
+      "file": "media/DeptyFlow-11-Journal-Adjustment-Branded.mp4",
+      "poster": "posters/DeptyFlow-11-Journal-Adjustment-Branded.jpg"
     }
   ]
 }
