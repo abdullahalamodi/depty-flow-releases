@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "lessons": [
+    {
+      "id": "00",
+      "category": "getting-started",
+      "title_ar": "البدء مع دبت فلو لأول مرة",
+      "title_en": "Getting started with Depty Flow",
+      "summary_ar": "إنشاء محل جديد أو نقل نشاط قائم وتجهيز أرصدة البداية.",
+      "summary_en": "Set up a new or existing shop, currency and opening balances.",
+      "duration_seconds": 186,
+      "file": "media/DeptyFlow-00-Getting-Started-Branded.mp4",
+      "poster": "posters/DeptyFlow-00-Getting-Started-Branded.jpg"
+    },
+    {
+      "id": "01",
+      "category": "inventory",
+      "title_ar": "إضافة منتج إلى المخزون",
+      "title_en": "Add a product to inventory",
+      "summary_ar": "إعداد بيانات المنتج وسعره وكميته.",
+      "summary_en": "Set product details, price and quantity.",
+      "duration_seconds": 42,
+      "file": "media/DeptyFlow-01-Add-Product-Branded.mp4",
+      "poster": "posters/DeptyFlow-01-Add-Product-Branded.jpg"
+    },
+    {
+      "id": "02",
+      "category": "sales",
+      "title_ar": "إنشاء فاتورة شراء",
+      "title_en": "Create a purchase invoice",
+      "summary_ar": "تسجيل مشتريات المحل وتأثيرها على المخزون والحسابات.",
+      "summary_en": "Record purchases and their effect on inventory and accounts.",
+      "duration_seconds": 38,
+      "file": "media/DeptyFlow-02-Purchase-Invoice-Branded.mp4",
+      "poster": "posters/DeptyFlow-02-Purchase-Invoice-Branded.jpg"
+    },
+    {
+      "id": "03",
+      "category": "sales",
+      "title_ar": "إنشاء فاتورة بيع",
+      "title_en": "Create a sales invoice",
+      "summary_ar": "إضافة الأصناف وإتمام البيع ومراجعة الفاتورة.",
+      "summary_en": "Add items, complete a sale and review the invoice.",
+      "duration_seconds": 35,
+      "file": "media/DeptyFlow-03-Sales-Invoice-Branded.mp4",
+      "poster": "posters/DeptyFlow-03-Sales-Invoice-Branded.jpg"
+    },
+    {
+      "id": "04",
+      "category": "accounting",
+      "title_ar": "سند قبض وصرف",
+      "title_en": "Record a receipt or payment",
+      "summary_ar": "تسجيل القبض والصرف من الصندوق والمالية.",
+      "summary_en": "Record receipts and payments in cash and finance.",
+      "duration_seconds": 40,
+      "file": "media/DeptyFlow-04-Receipt-Payment-Branded.mp4",
+      "poster": "posters/DeptyFlow-04-Receipt-Payment-Branded.jpg"
+    },
+    {
+      "id": "05",
+      "category": "inventory",
+      "title_ar": "تعديل المخزون",
+      "title_en": "Adjust inventory",
+      "summary_ar": "تسجيل تسوية الكمية ومراجعة رصيد المنتج.",
+      "summary_en": "Record stock adjustments and review product balance.",
+      "duration_seconds": 32,
+      "file": "media/DeptyFlow-05-Inventory-Adjustment-Branded.mp4",
+      "poster": "posters/DeptyFlow-05-Inventory-Adjustment-Branded.jpg"
+    },
+    {
+      "id": "06",
+      "category": "sales",
+      "title_ar": "مرتجع مبيعات",
+      "title_en": "Record a sales return",
+      "summary_ar": "تسجيل مرتجع وربطه بعملية البيع.",
+      "summary_en": "Record a return linked to a sale.",
+      "duration_seconds": 30,
+      "file": "media/DeptyFlow-06-Sales-Return-Branded.mp4",
+      "poster": "posters/DeptyFlow-06-Sales-Return-Branded.jpg"
+    },
+    {
+      "id": "07",
+      "category": "accounting",
+      "title_ar": "قائمة المركز المالي",
+      "title_en": "Balance sheet",
+      "summary_ar": "استعراض الأصول والالتزامات وحقوق الملكية.",
+      "summary_en": "Review assets, liabilities and equity.",
+      "duration_seconds": 28,
+      "file": "media/DeptyFlow-07-Balance-Sheet-Branded.mp4",
+      "poster": "posters/DeptyFlow-07-Balance-Sheet-Branded.jpg"
+    },
+    {
+      "id": "08",
+      "category": "security",
+      "title_ar": "إنشاء نسخة احتياطية",
+      "title_en": "Create a backup",
+      "summary_ar": "حفظ نسخة احتياطية مشفرة للبيانات في مكان آمن.",
+      "summary_en": "Save an encrypted backup in a safe location.",
+      "duration_seconds": 39,
+      "file": "media/DeptyFlow-08-Backup-Branded.mp4",
+      "poster": "posters/DeptyFlow-08-Backup-Branded.jpg"
+    }
+  ]
+}
