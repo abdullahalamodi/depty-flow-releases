@@ -132,6 +132,50 @@
       "duration_seconds": 69,
       "file": "media/DeptyFlow-11-Journal-Adjustment-Branded.mp4",
       "poster": "posters/DeptyFlow-11-Journal-Adjustment-Branded.jpg"
+    },
+    {
+      "id": "12",
+      "category": "accounting",
+      "title_ar": "إضافة حساب صندوق أو بنك",
+      "title_en": "Add a cash or bank account",
+      "summary_ar": "إنشاء حساب مالي مستقل ومراجعة رصيده وحركاته.",
+      "summary_en": "Create a separate financial account and review its balance and transactions.",
+      "duration_seconds": 46,
+      "file": "media/DeptyFlow-12-Add-Cash-Bank-Account-Branded.mp4",
+      "poster": "posters/DeptyFlow-12-Add-Cash-Bank-Account-Branded.jpg"
+    },
+    {
+      "id": "13",
+      "category": "accounting",
+      "title_ar": "التحويل بين الحسابات",
+      "title_en": "Transfer between accounts",
+      "summary_ar": "نقل الأموال بين الصندوق والبنك دون تسجيل مصروف أو إيراد.",
+      "summary_en": "Transfer funds between cash and bank without recording income or expense.",
+      "duration_seconds": 45,
+      "file": "media/DeptyFlow-13-Account-Transfer-Branded.mp4",
+      "poster": "posters/DeptyFlow-13-Account-Transfer-Branded.jpg"
+    },
+    {
+      "id": "14",
+      "category": "accounting",
+      "title_ar": "تقرير الأرباح والخسائر",
+      "title_en": "Profit and loss report",
+      "summary_ar": "مراجعة الإيرادات والتكاليف وصافي النتيجة خلال فترة.",
+      "summary_en": "Review revenue, costs and net result over a selected period.",
+      "duration_seconds": 45,
+      "file": "media/DeptyFlow-14-Profit-Loss-Branded.mp4",
+      "poster": "posters/DeptyFlow-14-Profit-Loss-Branded.jpg"
+    },
+    {
+      "id": "15",
+      "category": "security",
+      "title_ar": "استعادة نسخة احتياطية",
+      "title_en": "Restore a backup",
+      "summary_ar": "استعادة بيانات المحل من نسخة مشفرة والتحقق منها قبل الاعتماد.",
+      "summary_en": "Restore the shop from an encrypted backup and verify it before confirming.",
+      "duration_seconds": 50,
+      "file": "media/DeptyFlow-15-Restore-Backup-Branded.mp4",
+      "poster": "posters/DeptyFlow-15-Restore-Backup-Branded.jpg"
     }
   ]
 }
