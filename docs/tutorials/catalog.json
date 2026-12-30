@@ -186,6 +186,17 @@
       "duration_seconds": 50,
       "file": "media/DeptyFlow-15-Restore-Backup-Branded.mp4",
       "poster": "posters/DeptyFlow-15-Restore-Backup-Branded.jpg"
+    },
+    {
+      "id": "16",
+      "category": "inventory",
+      "title_ar": "استيراد المنتجات من Excel",
+      "title_en": "Import products from Excel",
+      "summary_ar": "إضافة قائمة منتجات من ملف Excel، ومعاينة البيانات قبل الاستيراد.",
+      "summary_en": "Import a list of products from an Excel file and preview the data before confirming.",
+      "duration_seconds": 35,
+      "file": "media/DeptyFlow-16-Import-Excel-Branded.mp4",
+      "poster": "posters/DeptyFlow-16-Import-Excel-Branded.jpg"
     }
   ]
 }
