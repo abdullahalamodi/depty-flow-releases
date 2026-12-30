@@ -10,7 +10,8 @@
       "summary_en": "Set up a new or existing shop, currency and opening balances.",
       "duration_seconds": 186,
       "file": "media/DeptyFlow-00-Getting-Started-Branded.mp4",
-      "poster": "posters/DeptyFlow-00-Getting-Started-Branded.jpg"
+      "poster": "posters/DeptyFlow-00-Getting-Started-Branded.jpg",
+      "youtube_id": "F00KhzmkqVw"
     },
     {
       "id": "01",
@@ -21,7 +22,8 @@
       "summary_en": "Set product details, price and quantity.",
       "duration_seconds": 42,
       "file": "media/DeptyFlow-01-Add-Product-Branded.mp4",
-      "poster": "posters/DeptyFlow-01-Add-Product-Branded.jpg"
+      "poster": "posters/DeptyFlow-01-Add-Product-Branded.jpg",
+      "youtube_id": "edUUxbrE11U"
     },
     {
       "id": "02",
@@ -32,7 +34,8 @@
       "summary_en": "Record purchases and their effect on inventory and accounts.",
       "duration_seconds": 38,
       "file": "media/DeptyFlow-02-Purchase-Invoice-Branded.mp4",
-      "poster": "posters/DeptyFlow-02-Purchase-Invoice-Branded.jpg"
+      "poster": "posters/DeptyFlow-02-Purchase-Invoice-Branded.jpg",
+      "youtube_id": "G82uvg_zetg"
     },
     {
       "id": "03",
@@ -43,7 +46,8 @@
       "summary_en": "Add items, complete a sale and review the invoice.",
       "duration_seconds": 35,
       "file": "media/DeptyFlow-03-Sales-Invoice-Branded.mp4",
-      "poster": "posters/DeptyFlow-03-Sales-Invoice-Branded.jpg"
+      "poster": "posters/DeptyFlow-03-Sales-Invoice-Branded.jpg",
+      "youtube_id": "bIUktFRIA20"
     },
     {
       "id": "04",
@@ -54,7 +58,8 @@
       "summary_en": "Record receipts and payments in cash and finance.",
       "duration_seconds": 40,
       "file": "media/DeptyFlow-04-Receipt-Payment-Branded.mp4",
-      "poster": "posters/DeptyFlow-04-Receipt-Payment-Branded.jpg"
+      "poster": "posters/DeptyFlow-04-Receipt-Payment-Branded.jpg",
+      "youtube_id": "bJEcjJxL6OU"
     },
     {
       "id": "05",
@@ -65,7 +70,8 @@
       "summary_en": "Record stock adjustments and review product balance.",
       "duration_seconds": 32,
       "file": "media/DeptyFlow-05-Inventory-Adjustment-Branded.mp4",
-      "poster": "posters/DeptyFlow-05-Inventory-Adjustment-Branded.jpg"
+      "poster": "posters/DeptyFlow-05-Inventory-Adjustment-Branded.jpg",
+      "youtube_id": "K0s3UvhUSe0"
     },
     {
       "id": "06",
@@ -76,7 +82,8 @@
       "summary_en": "Record a return linked to a sale.",
       "duration_seconds": 30,
       "file": "media/DeptyFlow-06-Sales-Return-Branded.mp4",
-      "poster": "posters/DeptyFlow-06-Sales-Return-Branded.jpg"
+      "poster": "posters/DeptyFlow-06-Sales-Return-Branded.jpg",
+      "youtube_id": "ZgZmoRgnkMI"
     },
     {
       "id": "07",
@@ -87,7 +94,8 @@
       "summary_en": "Review assets, liabilities and equity.",
       "duration_seconds": 28,
       "file": "media/DeptyFlow-07-Balance-Sheet-Branded.mp4",
-      "poster": "posters/DeptyFlow-07-Balance-Sheet-Branded.jpg"
+      "poster": "posters/DeptyFlow-07-Balance-Sheet-Branded.jpg",
+      "youtube_id": "MP85QufV_SA"
     },
     {
       "id": "08",
@@ -98,7 +106,8 @@
       "summary_en": "Save an encrypted backup in a safe location.",
       "duration_seconds": 39,
       "file": "media/DeptyFlow-08-Backup-Branded.mp4",
-      "poster": "posters/DeptyFlow-08-Backup-Branded.jpg"
+      "poster": "posters/DeptyFlow-08-Backup-Branded.jpg",
+      "youtube_id": "HLUKYYYxFJE"
     },
     {
       "id": "09",
@@ -109,7 +118,8 @@
       "summary_en": "Add parties, review balances and export statements.",
       "duration_seconds": 60,
       "file": "media/DeptyFlow-09-Party-Statements-Branded.mp4",
-      "poster": "posters/DeptyFlow-09-Party-Statements-Branded.jpg"
+      "poster": "posters/DeptyFlow-09-Party-Statements-Branded.jpg",
+      "youtube_id": "FJMx6vZeVNQ"
     },
     {
       "id": "10",
