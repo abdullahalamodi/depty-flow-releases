@@ -130,7 +130,8 @@
       "summary_en": "Record a shop expense from cash and review the transaction.",
       "duration_seconds": 53,
       "file": "media/DeptyFlow-10-Expense-Branded.mp4",
-      "poster": "posters/DeptyFlow-10-Expense-Branded.jpg"
+      "poster": "posters/DeptyFlow-10-Expense-Branded.jpg",
+      "youtube_id": "6d7pZwnc0UI"
     },
     {
       "id": "11",
@@ -141,7 +142,8 @@
       "summary_en": "Create, balance, save and post an accounting adjustment.",
       "duration_seconds": 69,
       "file": "media/DeptyFlow-11-Journal-Adjustment-Branded.mp4",
-      "poster": "posters/DeptyFlow-11-Journal-Adjustment-Branded.jpg"
+      "poster": "posters/DeptyFlow-11-Journal-Adjustment-Branded.jpg",
+      "youtube_id": "2-Upj7TvBUQ"
     },
     {
       "id": "12",
@@ -152,7 +154,8 @@
       "summary_en": "Create a separate financial account and review its balance and transactions.",
       "duration_seconds": 46,
       "file": "media/DeptyFlow-12-Add-Cash-Bank-Account-Branded.mp4",
-      "poster": "posters/DeptyFlow-12-Add-Cash-Bank-Account-Branded.jpg"
+      "poster": "posters/DeptyFlow-12-Add-Cash-Bank-Account-Branded.jpg",
+      "youtube_id": "4aSxMVtRx0Q"
     },
     {
       "id": "13",
@@ -163,7 +166,8 @@
       "summary_en": "Transfer funds between cash and bank without recording income or expense.",
       "duration_seconds": 45,
       "file": "media/DeptyFlow-13-Account-Transfer-Branded.mp4",
-      "poster": "posters/DeptyFlow-13-Account-Transfer-Branded.jpg"
+      "poster": "posters/DeptyFlow-13-Account-Transfer-Branded.jpg",
+      "youtube_id": "X-EXiXlg1eg"
     },
     {
       "id": "14",
@@ -174,7 +178,8 @@
       "summary_en": "Review revenue, costs and net result over a selected period.",
       "duration_seconds": 45,
       "file": "media/DeptyFlow-14-Profit-Loss-Branded.mp4",
-      "poster": "posters/DeptyFlow-14-Profit-Loss-Branded.jpg"
+      "poster": "posters/DeptyFlow-14-Profit-Loss-Branded.jpg",
+      "youtube_id": "2XI5wXQZnHw"
     },
     {
       "id": "15",
@@ -185,7 +190,8 @@
       "summary_en": "Restore the shop from an encrypted backup and verify it before confirming.",
       "duration_seconds": 50,
       "file": "media/DeptyFlow-15-Restore-Backup-Branded.mp4",
-      "poster": "posters/DeptyFlow-15-Restore-Backup-Branded.jpg"
+      "poster": "posters/DeptyFlow-15-Restore-Backup-Branded.jpg",
+      "youtube_id": "0GCL0eA0HfA"
     },
     {
       "id": "16",
@@ -196,7 +202,8 @@
       "summary_en": "Import a list of products from an Excel file and preview the data before confirming.",
       "duration_seconds": 35,
       "file": "media/DeptyFlow-16-Import-Excel-Branded.mp4",
-      "poster": "posters/DeptyFlow-16-Import-Excel-Branded.jpg"
+      "poster": "posters/DeptyFlow-16-Import-Excel-Branded.jpg",
+      "youtube_id": "l1F07i_VwRM"
     }
   ]
 }
